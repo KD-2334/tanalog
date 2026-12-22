@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>たなログ – 棚の中身が、ひと目でわかる。</title>
+  <meta name="description" content="倉庫やお店の在庫を、iPhoneとiPadでかんたんに管理できるアプリです。入庫・出庫はカメラでさっと記録。どの棚に何があるかも、すぐに分かります。">
+  <meta property="og:title" content="たなログ / TanaLog">
+  <meta property="og:image" content="https://kd-2334.github.io/tanalog/img/icon.jpg">
+  <meta name="theme-color" content="#EAF6F1">
+  <link rel="icon" href="img/icon.jpg">
+  <link rel="apple-touch-icon" href="img/icon.jpg">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-brand"><img src="img/icon.jpg" alt="" class="brand-icon" style="border-radius:22%;filter:none" width="34" height="34"><span data-i18n="brand">たなログ</span></a>
+      <div class="header-right">
+        <nav aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="active" data-i18n="nav_home">ホーム</a></li><li><a href="support.html" data-i18n="nav_support">サポート</a></li><li><a href="privacy-policy.html" data-i18n="nav_privacy">プライバシーポリシー</a></li>
+          </ul>
+        </nav>
+        <div class="lang-select-wrap">
+          <select id="langSelect" class="lang-select" aria-label="Language">
+            <option value="ja">日本語</option>
+            <option value="en">English</option>
+          </select>
+          <span class="lang-select-arrow" aria-hidden="true">▼</span>
+        </div>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Menu" aria-expanded="false">≡</button>
+      </div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html" class="active" data-i18n="nav_home">ホーム</a><a href="support.html" data-i18n="nav_support">サポート</a><a href="privacy-policy.html" data-i18n="nav_privacy">プライバシーポリシー</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">TanaLog</p>
+          <h1 data-i18n="hero_title" class="hero-title">棚の中身が、
+ひと目でわかる。</h1>
+          <p data-i18n="hero_desc" class="hero-desc">倉庫やお店の在庫を、iPhoneとiPadでかんたんに管理できるアプリです。入庫・出庫はカメラでさっと記録。どの棚に何があるかも、すぐに分かります。</p>
+          <ul class="hero-badges">
+            <li data-i18n="badge_price">無料（広告あり）</li>
+            <li data-i18n="badge_noacct">アカウント登録不要</li>
+            <li data-i18n="badge_os">iOS 26以降・iPad対応</li>
+          </ul>
+          <div class="hero-cta-row">
+            <div class="hero-store-group">
+              <img src="img/icon.jpg" alt="たなログ" class="app-icon-img app-icon-hero" width="56" height="56">
+              <span class="coming-soon" data-cta data-i18n="cta_soon">App Storeで近日公開</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-phones">
+          <div class="phone phone-back"><img src="img/map-ja.jpg" data-shot="map" alt="たなログ" loading="lazy"></div>
+          <div class="phone phone-front"><img src="img/home-ja.jpg" data-shot="home" alt="たなログ" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="feature-list">
+          <div class="feature-row">
+            <div class="feature-media"><div class="phone"><img src="img/scan-ja.jpg" data-shot="scan" alt="たなログ" loading="lazy"></div></div>
+            <div class="feature-text">
+              <div class="feature-num">FEATURE 01</div>
+              <h2 data-i18n="f1_title" class="feature-title">入庫・出庫は、カメラでさっと</h2>
+              <p data-i18n="f1_body" class="feature-body">バーコードやQRコードを映して、数を決めるだけ。バーコードがない品物も、カメラに映すと写真と文字から候補を出します。記録は履歴にまとめて残ります。</p>
+            </div>
+          </div>
+          <div class="feature-row reverse">
+            <div class="feature-media"><div class="phone"><img src="img/map-ja.jpg" data-shot="map" alt="たなログ" loading="lazy"></div></div>
+            <div class="feature-text">
+              <div class="feature-num">FEATURE 02</div>
+              <h2 data-i18n="f2_title" class="feature-title">保管マップで、場所が分かる</h2>
+              <p data-i18n="f2_body" class="feature-body">棚ごとに品物を並べて、どこに何があるかをひと目で確かめられます。棚の写真や絵をカードにして、めくって中身を見られます。</p>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-media"><div class="phone"><img src="img/home-ja.jpg" data-shot="home" alt="たなログ" loading="lazy"></div></div>
+            <div class="feature-text">
+              <div class="feature-num">FEATURE 03</div>
+              <h2 data-i18n="f3_title" class="feature-title">少ない・期限が近いを、お知らせ</h2>
+              <p data-i18n="f3_body" class="feature-body">在庫が少なくなった品物や、期限が近い品物をホームに出します。何個から知らせるか、何日前から知らせるかも選べて、通知でも受け取れます。</p>
+            </div>
+          </div>
+          <div class="feature-row reverse">
+            <div class="feature-media"><div class="phone"><img src="img/inventory-ja.jpg" data-shot="inventory" alt="たなログ" loading="lazy"></div></div>
+            <div class="feature-text">
+              <div class="feature-num">FEATURE 04</div>
+              <h2 data-i18n="f4_title" class="feature-title">iCloudで同期、控えも安心</h2>
+              <p data-i18n="f4_body" class="feature-body">同じApple Accountの端末どうしで、同じ内容を使えます。毎日の控え（バックアップ）を自動で取り、在庫の一覧や履歴はCSVで書き出せます。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="specs-grid">
+          <div class="spec-card"><p data-i18n="spec_os_label" class="spec-label">対応機種</p><p data-i18n="spec_os_val" class="spec-value">iPhone・iPad（iOS 26以降）</p></div>
+          <div class="spec-card"><p data-i18n="spec_price_label" class="spec-label">料金</p><p data-i18n="spec_price_val" class="spec-value">無料でお使いいただけます。画面の下に広告が出ます。「広告を非表示」（買い切りのアプリ内課金）で、広告をずっと消せます。</p></div>
+          <div class="spec-card"><p data-i18n="spec_priv_label" class="spec-label">プライバシー</p><p data-i18n="spec_priv_val" class="spec-value">アカウント登録は不要。データは端末と、あなたのiCloudだけに保存されます。</p><p class="spec-value" style="margin-top:12px;color:var(--text-muted)"><span data-i18n="spec_lang_label">言語</span>：<span data-i18n="spec_lang_val">日本語・英語</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section download-section">
+      <div class="container">
+        <div class="download-box">
+          <div class="download-text">
+            <div class="download-head">
+              <img src="img/icon.jpg" alt="たなログ" class="app-icon-img app-icon-bottom" width="72" height="72" loading="lazy">
+              <div>
+                <h2 data-i18n="bottom_title" class="section-heading">在庫の管理を、もっと楽に。</h2>
+                <p data-i18n="bottom_desc" class="section-lead">入れる・出す・確かめるを、ひとつのアプリで。</p>
+              </div>
+            </div>
+            <span class="coming-soon" data-cta data-i18n="cta_soon">App Storeで近日公開</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title" data-i18n="brand">たなログ</p>
+          <ul class="footer-list">
+            <li><a href="index.html" data-i18n="nav_home">ホーム</a></li>
+            <li><a href="support.html" data-i18n="nav_support">サポート</a></li>
+            <li><a href="privacy-policy.html" data-i18n="nav_privacy">プライバシーポリシー</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title" data-i18n="footer_lang_label">アプリの言語</p>
+          <ul class="footer-list"><li data-i18n="footer_lang_val">日本語・英語</li></ul>
+        </div>
+        <div>
+          <p class="footer-title" data-i18n="footer_apps">風雷神のほかのアプリ</p>
+          <ul class="footer-list">
+            <li><a href="../plamoroom/" target="_blank" rel="noopener noreferrer">PlamoRoom</a></li>
+            <li><a href="../takt-time-count/" target="_blank" rel="noopener noreferrer">Takt Time Count</a></li>
+            <li><a href="../kanji-name/" target="_blank" rel="noopener noreferrer">Kanji Name</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright" data-i18n="footer_copy">© 2026 Furaijin</p>
+      </div>
+      <p class="legal-note" data-i18n="legal">Apple、iPhone、iPadは、米国およびその他の国で登録されたApple Inc.の商標です。</p>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+</body>
+</html>
