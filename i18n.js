@@ -1,7 +1,7 @@
 /* たなログ — 日本語・英語の切り替え（Cookieなし、localStorageだけ）。PlamoRoom のページと同じ作り。make.py で作る */
 (function () {
   var SITE_CONFIG = {
-  "appStoreUrl": "",
+  "appStoreUrl": "https://apps.apple.com/app/id6850538726",
   "contactFormUrl": "https://forms.gle/aUvyaiRtX9xH6oQMA"
 };
   var SUPPORTED = ["ja", "en"];
