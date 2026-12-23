@@ -238,3 +238,6 @@ a:hover { color: var(--accent-hover); }
 .hero-qr-label { white-space: nowrap; max-width: none; }
 .qr-card-sm img { width: 64px; height: 64px; }
 @media (max-width: 960px) { .hero-qr-label { display: none; } }
+
+/* アプリ名を言語に合わせて切り替える */
+html:lang(ja) .n-en, html:not(:lang(ja)) .n-ja { display: none; }
