@@ -21,7 +21,9 @@
     "badge_noacct": "アカウント登録不要",
     "badge_os": "iOS 26以降・iPad対応",
     "cta_soon": "App Storeで近日公開",
-    "cta_live": "App Storeでダウンロード",
+    "cta_live": "App Storeからダウンロード",
+    "qr_label": "iPhoneで読み取る",
+    "qr_alt": "たなログのApp StoreページのQRコード",
     "f1_title": "入庫・出庫は、カメラでさっと",
     "f1_body": "バーコードやQRコードを映して、数を決めるだけ。バーコードがない品物も、カメラに映すと写真と文字から候補を出します。記録は履歴にまとめて残ります。",
     "f2_title": "保管マップで、場所が分かる",
@@ -114,6 +116,8 @@
     "badge_os": "iOS 26 or later · iPad",
     "cta_soon": "Coming soon to the App Store",
     "cta_live": "Download on the App Store",
+    "qr_label": "Scan with iPhone",
+    "qr_alt": "QR code for TanaLog on the App Store",
     "f1_title": "Stock in and out with the camera",
     "f1_body": "Scan a barcode or QR code and choose the quantity. For items without a barcode, the camera suggests matches from photos and text. Every change is kept in the history.",
     "f2_title": "See where things are",
@@ -228,6 +232,15 @@
       shots[s].setAttribute("src", "img/" + shots[s].getAttribute("data-shot") + "-" + code + ".jpg");
       shots[s].setAttribute("alt", dict.brand);
     }
+
+    /* App Storeの公式バッジとQRコードも言語に合わせる */
+    var badges = document.querySelectorAll("[data-appstore-badge]");
+    for (var b = 0; b < badges.length; b++) {
+      badges[b].setAttribute("src", "appstore-badge-" + code + ".svg");
+      badges[b].setAttribute("alt", dict.cta_live);
+    }
+    var qrs = document.querySelectorAll("[data-qr]");
+    for (var q = 0; q < qrs.length; q++) qrs[q].setAttribute("alt", dict.qr_alt);
 
     var ctas = document.querySelectorAll("[data-cta]");
     for (var j = 0; j < ctas.length; j++) {

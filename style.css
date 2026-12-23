@@ -230,3 +230,11 @@ a:hover { color: var(--accent-hover); }
 .site-header { box-shadow: 0 1px 0 rgba(19,112,106,0.06); }
 .section-alt { background-color: #DCEFE7; }
 @media (max-width: 820px) { .contact-card { padding: 24px; } .contact-card .btn-primary { padding: 14px 18px; } }
+
+/* App StoreのQRコード: 明るい背景に合わせて影を弱める */
+.qr-card { border: 1px solid var(--border); }
+.qr-card-sm { box-shadow: 0 4px 14px rgba(19, 80, 70, 0.14); }
+.qr-card-lg { box-shadow: 0 12px 30px rgba(19, 80, 70, 0.16); }
+.hero-qr-label { white-space: nowrap; max-width: none; }
+.qr-card-sm img { width: 64px; height: 64px; }
+@media (max-width: 960px) { .hero-qr-label { display: none; } }

@@ -10,7 +10,7 @@
   <meta name="theme-color" content="#EAF6F1">
   <link rel="icon" href="img/icon.jpg">
   <link rel="apple-touch-icon" href="img/icon.jpg">
-  <link rel="stylesheet" href="style.css?v=1">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
   <header class="site-header">
@@ -53,7 +53,12 @@
           <div class="hero-cta-row">
             <div class="hero-store-group">
               <img src="img/icon.jpg" alt="たなログ" class="app-icon-img app-icon-hero" width="56" height="56">
-              <span class="coming-soon" data-cta data-i18n="cta_soon">App Storeで近日公開</span>
+              <a class="appstore-badge-link" href="https://apps.apple.com/app/id6850538726" target="_blank" rel="noopener noreferrer"><img src="appstore-badge-ja.svg" alt="App Storeからダウンロード" class="appstore-badge-img" data-appstore-badge></a>
+            </div>
+            <span class="cta-divider" aria-hidden="true"></span>
+            <div class="hero-qr">
+              <div class="qr-card qr-card-sm"><img src="qr-code.png" alt="たなログのApp StoreページのQRコード" data-qr width="64" height="64"></div>
+              <span class="qr-label hero-qr-label" data-i18n="qr_label">iPhoneで読み取る</span>
             </div>
           </div>
         </div>
@@ -124,7 +129,11 @@
                 <p data-i18n="bottom_desc" class="section-lead">入れる・出す・確かめるを、ひとつのアプリで。</p>
               </div>
             </div>
-            <span class="coming-soon" data-cta data-i18n="cta_soon">App Storeで近日公開</span>
+            <a class="appstore-badge-link" href="https://apps.apple.com/app/id6850538726" target="_blank" rel="noopener noreferrer"><img src="appstore-badge-ja.svg" alt="App Storeからダウンロード" class="appstore-badge-img appstore-badge-lg" data-appstore-badge></a>
+          </div>
+          <div class="bottom-qr">
+            <div class="qr-card qr-card-lg"><img src="qr-code.png" alt="たなログのApp StoreページのQRコード" data-qr width="136" height="136" loading="lazy"></div>
+            <p class="qr-label" data-i18n="qr_label">iPhoneで読み取る</p>
           </div>
         </div>
       </div>
@@ -163,6 +172,6 @@
     </div>
   </footer>
 
-  <script src="i18n.js"></script>
+  <script src="i18n.js?v=2"></script>
 </body>
 </html>
